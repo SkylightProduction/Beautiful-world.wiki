@@ -13,3 +13,11 @@ To get the uncharged version, **you need to kill some [Endermans](https://minecr
 Pitahaya is a fruit that can be found on a [tree]() in the [Beautiful world]() dimension.
 
 It is needed to cure the [infection]() in [virus biomes]().
+
+# Infected iron ingot
+
+![](https://cdn.discordapp.com/attachments/1014200166473023540/1080525797015703613/Infected_iron_ingot.png)
+
+Infected iron ingot is needed to create a [void workbench]() and [BW workbench]().
+
+Ore appears in [virus biomes]().
