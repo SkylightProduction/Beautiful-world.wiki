@@ -2,6 +2,14 @@
 
 ![](https://cdn.discordapp.com/attachments/1014200166473023540/1080508929324372018/amulet_of_creation200x200.png)
 
-This item is needed to activate portals from the Beautiful world mod.
+**This item is needed to activate portals from the Beautiful world mod.**
 
-To get the uncharged version, **you need to kill some [Endermans](https://minecraft.fandom.com/wiki/Enderman). And with a 7% chance you will get this item.** After that go to the dimension "[Nether](https://minecraft.fandom.com/wiki/The_Nether)", there in biomes Warped forest or Crimson forest or Soul sand valley, press the right button holding the amulet in his hands. In order to obtain an amulet capable of activating a portal to the Beautiful world, visit the dimension "[End](https://minecraft.fandom.com/wiki/The_End)", go to the biomes End highlands or End midlands or Small End islands, and also right-click to charge the amulet.
+To get the uncharged version, **you need to kill some [Endermans](https://minecraft.fandom.com/wiki/Enderman). And with a 7% chance you will get this item.** After that go to the dimension "[Nether](https://minecraft.fandom.com/wiki/The_Nether)", **there in biomes Warped forest or Crimson forest or Soul sand valley**, press the right button holding the amulet in his hands. In order to obtain an amulet capable of activating a portal to the Beautiful world, visit the dimension "[End](https://minecraft.fandom.com/wiki/The_End)", **go to the biomes End highlands or End midlands or Small End islands**, and also right-click to charge the amulet.
+
+# Pitahaya
+
+![](https://cdn.discordapp.com/attachments/1014200166473023540/1080521493521387721/pitahaya200x200.png)
+
+Pitahaya is a fruit that can be found on a [tree]() in the [Beautiful world]() dimension.
+
+It is needed to cure the [infection]() in [virus biomes]().
