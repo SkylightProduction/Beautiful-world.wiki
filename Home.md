@@ -1,2 +1,11 @@
-Beautiful world wiki
-<img src="./photos/beautiful-world-logo.png">
+# Beautiful world wiki 
+
+![](https://cdn.discordapp.com/attachments/1014200166473023540/1080504567751512204/beautiful-world-logo.png)
+
+**Beautiful world** is a modification for Minecraft that adds a new dimension, items, ore, weapons and more.
+---
+[![blocks](https://cdn.discordapp.com/attachments/1014200166473023540/1080506884211097620/overloud_block200x200.png)]()
+[![items](https://cdn.discordapp.com/attachments/1014200166473023540/1080508929324372018/amulet_of_creation200x200.png)]()
+[![toolsandweapons](https://cdn.discordapp.com/attachments/1014200166473023540/1080508929555046512/overloud_sword200x200.png)]()
+[![dimensions](https://cdn.discordapp.com/attachments/1014200166473023540/1080507850398367834/bw_portal200x200.png)]()
+---
