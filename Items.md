@@ -21,3 +21,10 @@ It is needed to cure the [infection]() in [virus biomes]().
 Infected iron ingot is needed to create a [void workbench]() and [BW workbench]().
 
 Ore appears in [virus biomes]().
+
+# Overloud
+
+![](https://cdn.discordapp.com/attachments/1014200166473023540/1080527882620780614/overloud_ingot.png)
+![](https://user-images.githubusercontent.com/112332753/222202440-aa495300-d347-4967-a4b2-bb0cdc538b5e.png)
+
+Overloud is a new kind of metal from the [Ender world](https://minecraft.fandom.com/wiki/The_End). It can be used to create almost the most powerful tools and armour in the modification. It is also used to create many other things, for example: [Zenith]().
