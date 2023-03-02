@@ -13,4 +13,5 @@
 [![effects](https://cdn.discordapp.com/attachments/1014200166473023540/1080524619053805568/immunity.png)]()
 [![biomes](https://cdn.discordapp.com/attachments/1014200166473023540/1080529995962789970/rte.png)]()
 [![crafts](https://cdn.discordapp.com/attachments/1014200166473023540/1080533434461593700/overloud_edwrtblock.png)]()
+[![mobs](https://cdn.discordapp.com/attachments/1014200166473023540/1080858664061112442/5.png)]()
 ---
