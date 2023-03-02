@@ -4,7 +4,7 @@
 
 **This item is needed to activate portals from the Beautiful world mod.**
 
-To get the uncharged version, **you need to kill some [Endermans](https://minecraft.fandom.com/wiki/Enderman). And with a 7% chance you will get this item.** After that go to the dimension "[Nether](https://minecraft.fandom.com/wiki/The_Nether)", **there in biomes Warped forest or Crimson forest or Soul sand valley**, press the right button holding the amulet in his hands. In order to obtain an amulet capable of activating a portal to the Beautiful world, visit the dimension "[End](https://minecraft.fandom.com/wiki/The_End)", **go to the biomes End highlands or End midlands or Small End islands**, and also right-click to charge the amulet.
+To get the uncharged version, **you need to kill some [Endermans](https://minecraft.fandom.com/wiki/Enderman). And with a 5% chance you will get this item.** After that go to the dimension "[Nether](https://minecraft.fandom.com/wiki/The_Nether)", **there in biomes Warped forest or Crimson forest or Soul sand valley**, press the right button holding the amulet in his hands. In order to obtain an amulet capable of activating a portal to the Beautiful world, visit the dimension "[End](https://minecraft.fandom.com/wiki/The_End)", **go to the biomes End highlands or End midlands or Small End islands**, and also right-click to charge the amulet.
 
 # Pitahaya
 
