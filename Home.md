@@ -1,5 +1,5 @@
 # Beautiful world wiki 
-
+## **```Wiki page is not finished yet!```**
 <p align="center">
   <img width="599" height="208" src="https://cdn.discordapp.com/attachments/1014200166473023540/1080504567751512204/beautiful-world-logo.png">
 </p>
