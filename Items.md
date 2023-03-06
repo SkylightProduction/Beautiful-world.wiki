@@ -20,7 +20,7 @@ It is needed to cure the [infection]() in [virus biomes]().
 
 Infected iron ingot is needed to create a [void workbench]() and [BW workbench]().
 
-Ore appears in [virus biomes]().
+Spawn: [virus biomes]().
 
 # Overloud
 
