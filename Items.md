@@ -1,5 +1,8 @@
 # Amulet of creation 
-
+![](https://cdn.discordapp.com/attachments/1014200166473023540/1082277108610519040/amulet_of_creation_zero.png)
+![](https://cdn.discordapp.com/attachments/1014200166473023540/1082277108321095700/amulet_of_creation_n.png)
+![](https://cdn.discordapp.com/attachments/1014200166473023540/1082277107792625746/amulet_of_creation_en.png)
+![](https://cdn.discordapp.com/attachments/1014200166473023540/1082277107566137375/amulet_of_creation_eno.png)
 ![](https://cdn.discordapp.com/attachments/1014200166473023540/1080508929324372018/amulet_of_creation200x200.png)
 
 **This item is needed to activate portals from the Beautiful world mod.**
