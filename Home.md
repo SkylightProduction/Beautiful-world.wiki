@@ -8,7 +8,7 @@
 ---
 [![blocks](https://cdn.discordapp.com/attachments/1014200166473023540/1080506884211097620/overloud_block200x200.png)]()
 [![items](https://cdn.discordapp.com/attachments/1014200166473023540/1080508929324372018/amulet_of_creation200x200.png)](https://github.com/SkylightProduction/Beautiful-world/wiki/Items)
-[![toolsandweapons](https://cdn.discordapp.com/attachments/1014200166473023540/1080508929555046512/overloud_sword200x200.png)]()
+[![toolsandweapons](https://cdn.discordapp.com/attachments/1014200166473023540/1082702147440881815/sentinel.png)]()
 [![dimensions](https://cdn.discordapp.com/attachments/1014200166473023540/1080507850398367834/bw_portal200x200.png)]()
 [![effects](https://cdn.discordapp.com/attachments/1014200166473023540/1080524619053805568/immunity.png)]()
 [![biomes](https://cdn.discordapp.com/attachments/1014200166473023540/1080529995962789970/rte.png)]()
