@@ -7,13 +7,13 @@
 ## BW Crafting table recipe:
 ![](https://cdn.discordapp.com/attachments/1014200166473023540/1081251474891354182/2023-03-03_23.19.3430.png)
 ## Overloud sword recipe:
-![](https://cdn.discordapp.com/attachments/1014200166473023540/1081246217369034872/2023-03-03_22.30.243564.png)
+![](https://cdn.discordapp.com/attachments/1014200166473023540/1082924877863993354/2023-03-08_14.14.7802.png)
 ## Overloud pickaxe recipe:
 ![](https://cdn.discordapp.com/attachments/1014200166473023540/1081246218354696222/2023-03-03_22.30.265786.png)
 ## Overloud hoe recipe:
-![](https://cdn.discordapp.com/attachments/1014200166473023540/1081246257277845654/2023-03-03_23.04.2548.png)
+![](https://cdn.discordapp.com/attachments/1014200166473023540/1082924878098870422/2023-03-08_14.13.756.png)
 ## Overloud axe recipe:
-![](https://media.discordapp.net/attachments/1014200166473023540/1081246257705660587/2023-03-03_22.30.2987067.png)
+![](https://cdn.discordapp.com/attachments/1014200166473023540/1082924877578768434/2023-03-08_14.13.759.png)
 ## Overloud shovel recipe:
 ![](https://media.discordapp.net/attachments/1014200166473023540/1081246217926869082/2023-03-03_22.30.254329.png)
 ## Crystallite recipe:
